@@ -1,0 +1,53 @@
+ __pycache__/
+ *.py[cod]
+ .venv/
+ wheels/
+ input/*
+ !input/.gitkeep
+ output/*
+ !output/.gitkeep
++
++# 환경 변수 및 개인 설정
++.env
++.env.*
++!.env.example
++
++# Python 테스트 및 캐시
++.pytest_cache/
++.mypy_cache/
++.ruff_cache/
++.coverage
++htmlcov/
++
++# 빌드 결과물
++build/
++dist/
++*.egg-info/
++
++# OCR 및 LLM 모델
++/.paddlex/
++/.paddleocr/
++/.ollama/
++/models/
++*.gguf
++*.safetensors
++*.pdparams
++*.pdiparams
++
++# 로그 및 성능 측정 부산물
++*.log
++*.prof
++
++# IDE
++.vscode/
++.idea/
++
++# Windows 및 macOS
++Thumbs.db
++Desktop.ini
++.DS_Store
++
++# 임시 파일
++*.tmp
++*.bak
++*.swp
